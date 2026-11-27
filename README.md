@@ -4,48 +4,53 @@ undergraduate and major in AI
 
 building stuff with agentic coding
 
-![Python](https://img.shields.io/badge/-Python-3178C6?style=flat-square&logo=Python&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=Linux&logoColor=black)
 ![KDE](https://img.shields.io/badge/-KDE-1D99F3?style=flat-square&logo=KDE&logoColor=white)
-![OpenCode](https://img.shields.io/badge/-OpenCode-121212?style=flat-square)
+![Obsidian](https://img.shields.io/badge/-obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+![OpenCode](https://img.shields.io/badge/-OpenCode-121212?style=flat-square&logo=opencode)
 
-## Projects
+## Working on
+- [threecode](https://github.com/kriss-spy/obsidian-t3code) - use T3 Code in Obsidain
+- [obsidian-opencode](https://github.com/kriss-spy/obsidian-opencode) - use OpenCode CLI in Obsidian
 
-### opencode
-
-- ⭐⭐[obsidian-opencode](https://github.com/kriss-spy/obsidian-opencode)
-- [opencode-jupyter](https://github.com/kriss-spy/opencode-jupyter)
-- ⭐[opencode-skill-timeline](https://github.com/kriss-spy/opencode-skill-timeline)
-- ⭐[opencode-scroll-tabs](https://github.com/kriss-spy/opencode-scroll-tabs)
-- ⭐[opencode-latex](https://github.com/kriss-spy/opencode-latex)
+## Active
 
 ### obsidian
 
-- [obsidian-opencode](https://github.com/kriss-spy/obsidian-opencode)
-- [frontmatter-templater](https://github.com/kriss-spy/frontmatter-templater)
-- [plugman](https://github.com/kriss-spy/plugman)
+- [threecode](https://github.com/kriss-spy/obsidian-t3code) - use T3 Code in Obsidain
+- [obsidian-opencode](https://github.com/kriss-spy/obsidian-opencode) - use OpenCode CLI in Obsidian
+- [frontmatter-templater](https://github.com/kriss-spy/frontmatter-templater) - configure folder template in folder note's frontmater
+- [plugman](https://github.com/kriss-spy/plugman) - package manager for Obsidian plugins
 
-### websites
+### opencode
 
-- <https://dailymiku.dev>
-- <https://kriss-spy.github.io/linux-world-domination>
-- <https://hololive-connections-atlas.vercel.app>
+- [obsidian-opencode](https://github.com/kriss-spy/obsidian-opencode) - use OpenCode CLI in Obsidian
+- [opencode-jupyter](https://github.com/kriss-spy/opencode-jupyter) - a bridge for opencode + vscode + jupyter
+- [opencode-skill-timeline](https://github.com/kriss-spy/opencode-skill-timeline) - OpenCode CLI plugin to locate called skills of current session
+- [opencode-scroll-tabs](https://github.com/kriss-spy/opencode-scroll-tabs) - scroll OpenCode CLI v2 tabs with mouse wheels
+- [opencode-latex](https://github.com/kriss-spy/opencode-latex) - render LaTeX in OpenCode CLi
+
+### agent skills
+
+- [skills](https://github.com/kriss-spy/skills) - miscellaneous skills I use
+- [obsidian-skills](https://github.com/kriss-spy/obsidian-skills) skills for obsidian vaults and plugin development
+- [skillboard](https://github.com/kriss-spy/skillboard) CLI utility to list skills installed on this machine
+
+### utilities
+
+- [bilidl](https://github.com/kriss-spy/bilidl) - my solution to download bilibili videos from CLI
 
 ### blue archive
 
 https://github.com/Millennium-GDD
 
-- [bluecafe](https://github.com/Millennium-GDD/bluecafe)
-- [onlystory](https://github.com/kriss-spy/onlystory)
+- [bluecafe](https://github.com/Millennium-GDD/bluecafe) - build cafe scenes using real game assets
+- [onlystory](https://github.com/kriss-spy/onlystory) - local story reader for gacha games
+- [bluex](https://github.com/Millennium-GDD/bluex) - Blue Archive theme for X (Twitter)
 
-### agent skills
+### hobby websites
 
-- [skills](https://github.com/kriss-spy/skills)
-- ⭐[obsidian-skills](https://github.com/kriss-spy/obsidian-skills)
-- [skillboard](https://github.com/kriss-spy/skillboard)
-
-### utilities
-
-- [dtrans](https://github.com/kriss-spy/deep-translate-shell)
-- [bilidl](https://github.com/kriss-spy/bilidl)
+- <https://dailymiku.dev>
+- <https://kriss-spy.github.io/linux-world-domination>
+- <https://hololive-connections-atlas.vercel.app> - visualize hololive members' connections
 
